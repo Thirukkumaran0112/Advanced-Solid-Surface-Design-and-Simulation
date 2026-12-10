@@ -32,5 +32,4 @@ To create a 3D mechanical assembly by combining three individual solid component
 The 3D mechanical assembly consisting of three individual solid components was successfully represented and exported in STEP format.
 
 ## CAD / Assembly File
-
-**212224080058 E3 (Assemble Design) A.1.stp**
+https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
