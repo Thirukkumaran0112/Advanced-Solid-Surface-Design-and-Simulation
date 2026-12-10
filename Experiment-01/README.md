@@ -1,4 +1,4 @@
-# Experiment 01 – Basic Solid Modeling
+# Experiment 01 – Part Design
 
 ## Aim
 
