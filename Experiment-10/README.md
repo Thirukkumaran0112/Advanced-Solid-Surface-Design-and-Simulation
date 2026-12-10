@@ -32,7 +32,7 @@ To perform static structural analysis of a simply supported beam to study its de
 
 ## Result
 
-
+The simply supported beam model was prepared using AISI 1020 steel for static structural analysis. The finite element setup was created, but the simulation results could not be verified.
 
 ## Simulation File
 
