@@ -1,4 +1,4 @@
-# Dryer – 3D Surface Modeling
+# Experiment 08 - Surface Modeling
 
 ## Aim
 
