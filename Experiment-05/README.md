@@ -33,4 +33,4 @@ The 3D rectangular frame assembly consisting of four solid components, connectin
 
 ## CAD / Assembly File
 
-**212224080058_(Assembly 2) A.1.stp**
+(https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p)
