@@ -34,4 +34,4 @@ The 3D solid model of a rectangular open-top housing with two cylindrical featur
 
 ## CAD File
 
-**212224080058_E2b A.1.stp**
+(https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p)
