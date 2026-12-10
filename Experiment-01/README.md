@@ -32,4 +32,4 @@ The 3D solid model of the stepped mechanical support structure was successfully 
 
 ## CAD File
 
-**212224080058_E1b A.1.stp**
+https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
