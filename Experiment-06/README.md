@@ -1,4 +1,4 @@
-# Experiment 06 – Surface Design
+# Experiment 06 – Surface Modeling
 
 ## Aim
 
