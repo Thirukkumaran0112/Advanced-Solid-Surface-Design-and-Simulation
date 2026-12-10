@@ -32,5 +32,4 @@ To create a 3D solid model of a shaft-like mechanical component with a central r
 The 3D solid model of the shaft-like mechanical component with a central raised body and extended cylindrical ends was successfully represented and exported in STEP format.
 
 ## CAD File
-
-**212224080058_E2_A A.1.stp**
+ (https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p)
