@@ -1,4 +1,4 @@
-# Experiment 02 – 3D Solid Modeling
+# Experiment 02 – Part Design
 
 ## Aim
 
