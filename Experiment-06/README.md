@@ -34,4 +34,4 @@ The circular dish-like surface model with a raised outer rim, concentric surface
 
 ## CAD File
 
-**212224080058_GENERATIVE SURFACE A.1.stp**
+https://drive.google.com/drive/folders/1t-Wd7_z8oJAbKmFehk1KXBAtXawreB8p
